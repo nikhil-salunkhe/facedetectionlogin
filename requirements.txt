@@ -1,6 +1,0 @@
-flask
-flask-cors
-face-recognition
-opencv-python
-numpy
-gunicorn
